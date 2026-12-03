@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-03",
+  "notes": "Harbour Clinic sent an enquiry yesterday and there is no reply. Pin Homes call at 11:00. Invoice draft for AcadiLock is due today.",
+  "unanswered": [
+    {
+      "who": "Harbour Clinic",
+      "arrived": "2026-12-02",
+      "note": "Harbour Clinic sent an enquiry yesterday and there is no reply."
+    }
+  ],
+  "calls": [
+    {
+      "who": "Pin Homes",
+      "at": "11:00"
+    }
+  ],
+  "deliverable": {
+    "client": "AcadiLock",
+    "item": "Invoice draft for AcadiLock is due today."
+  },
+  "follow_up": {
+    "owner": "Sam",
+    "action": "Reply to Harbour Clinic today",
+    "due": "2026-12-03"
+  },
+  "roster": ["Sam"]
+}

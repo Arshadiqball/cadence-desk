@@ -1,0 +1,19 @@
+{
+  "month": "2026-12",
+  "hours_file": true,
+  "ledger": "Shipped the Maldives guide. AcadiLock invoice is still open. Unbilled hours for Pin Homes are 12. Priority one is the clinic follow-up. Priority two is the AirBlue connector. Priority three is the month invoice.",
+  "shipped": ["Shipped the Maldives guide."],
+  "open": ["AcadiLock invoice is still open."],
+  "unbilled": [
+    {
+      "client": "Pin Homes",
+      "hours": 12,
+      "source": "Unbilled hours for Pin Homes are 12."
+    }
+  ],
+  "priorities": [
+    "Priority one is the clinic follow-up.",
+    "Priority two is the AirBlue connector.",
+    "Priority three is the month invoice."
+  ]
+}

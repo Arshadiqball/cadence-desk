@@ -1,0 +1,17 @@
+{
+  "notes": "North Motors Group is live. Harbour Travel Desk is pending.",
+  "posts": [
+    {
+      "id": "01",
+      "community": "North Motors Group",
+      "status": "live",
+      "note": "North Motors Group is live."
+    },
+    {
+      "id": "09",
+      "community": "Harbour Travel Desk",
+      "status": "pending",
+      "note": "Harbour Travel Desk is pending."
+    }
+  ]
+}

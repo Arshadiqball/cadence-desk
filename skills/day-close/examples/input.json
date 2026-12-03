@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-03",
+  "notes": "Replied to Harbour Clinic about missed calls. Pin Homes call at 11:00 still needs a note.",
+  "roster": ["Sam"],
+  "done": ["Replied to Harbour Clinic about missed calls."],
+  "carry": [
+    {
+      "item": "Pin Homes call at 11:00 still needs a note.",
+      "owner": "Sam",
+      "due": "2026-12-04"
+    }
+  ]
+}

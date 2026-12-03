@@ -1,0 +1,14 @@
+{
+  "month": "2026-12",
+  "ledger": "Pin Homes renews on 2026-12-15. AcadiLock renews on 2027-01-04.",
+  "renewals": [
+    {
+      "client": "Pin Homes",
+      "on": "2026-12-15",
+      "line": "Pin Homes renews on 2026-12-15.",
+      "amount": null,
+      "verified": false
+    }
+  ],
+  "verified_amounts": []
+}

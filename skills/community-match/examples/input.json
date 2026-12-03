@@ -1,0 +1,12 @@
+{
+  "catalog": [
+    {"id": "01", "market": "Automotive"},
+    {"id": "09", "market": "Travel"}
+  ],
+  "communities": [
+    {"name": "North Motors Group", "admits": ["Automotive"]},
+    {"name": "Harbour Travel Desk", "admits": ["Travel"]},
+    {"name": "Python Developers", "admits": ["Engineering"]}
+  ],
+  "next": {"id": "09", "community": "Harbour Travel Desk"}
+}

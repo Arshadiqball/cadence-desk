@@ -1,0 +1,13 @@
+{
+  "client": "Pin Homes",
+  "month": "2026-12",
+  "ledger": "Shipped the listing reply flow for Pin Homes. Waiting on floor plans from Pin Homes. Hours on the file are 12.",
+  "shipped": ["Shipped the listing reply flow for Pin Homes."],
+  "waiting": ["Waiting on floor plans from Pin Homes."],
+  "invoice": {
+    "hours": 12,
+    "amount": null,
+    "verified": false
+  },
+  "verified_amounts": []
+}

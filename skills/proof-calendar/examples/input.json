@@ -1,0 +1,26 @@
+{
+  "catalog": [
+    {
+      "id": "01",
+      "market": "Automotive",
+      "hook": "Most car buyers don't say no."
+    },
+    {
+      "id": "09",
+      "market": "Travel",
+      "hook": "The Maldives, inside ChatGPT and Claude."
+    }
+  ],
+  "log": [
+    {
+      "id": "01",
+      "community": "North Motors Group",
+      "on": "2026-12-02"
+    }
+  ],
+  "next": {
+    "id": "09",
+    "community": "Harbour Travel Desk",
+    "on": "2026-12-04"
+  }
+}

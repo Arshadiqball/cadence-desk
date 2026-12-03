@@ -1,0 +1,19 @@
+{
+  "catalog": [
+    {"id": "01", "market": "Automotive", "hook": "Most car buyers don't say no."},
+    {"id": "03", "market": "Real estate", "hook": "Property buyers enquire at midnight."},
+    {"id": "05", "market": "Healthcare", "hook": "Missed calls are missed patients."},
+    {"id": "07", "market": "Ecommerce", "hook": "Great products don't sell themselves."},
+    {"id": "09", "market": "Travel", "hook": "The Maldives, inside ChatGPT and Claude."},
+    {"id": "11", "market": "Recruitment", "hook": "Job seekers don't need more listings."},
+    {"id": "13", "market": "Education", "hook": "An AI coach that runs real interviews, out loud."},
+    {"id": "15", "market": "Engineering", "hook": "AI that reviews engineering plans and cites the exact page."},
+    {"id": "17", "market": "SaaS", "hook": "150+ integrations. One platform that talks to everything."},
+    {"id": "19", "market": "Aviation", "hook": "Connecting airline systems so data moves without manual work."},
+    {"id": "21", "market": "Manufacturing", "hook": "One version of the truth, from lead to invoice."},
+    {"id": "23", "market": "Consumer brands", "hook": "The brands we've helped grow, and what they taught us."},
+    {"id": "25", "market": "Mobility", "hook": "Four airport-parking apps, live on the App Store and Google Play."},
+    {"id": "27", "market": "Professional services", "hook": "AI that reads your documents and shows its sources."},
+    {"id": "29", "market": "Agencies", "hook": "The tools we built for agencies and creators."}
+  ]
+}
